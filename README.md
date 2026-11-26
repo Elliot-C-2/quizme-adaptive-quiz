@@ -10,9 +10,9 @@ Built with Bubble (a no-code web app builder) and the OpenAI API, as a team proj
 
 ## Demo
 
-<!-- To show the video here: edit this file on github.com and drag demo/quizme-demo.mp4 onto this line. -->
+https://github.com/user-attachments/assets/ae330dce-3504-4403-a244-8efa33f07352
 
-[Watch the demo video](demo/quizme-demo.mp4) (about 7 minutes, no sound, with on-screen captions)
+[Watch the demo video] (About 7 minutes, no sound, with on-screen captions.)
 
 The video shows a full 10-question quiz, the difficulty going up after 2 correct answers and down after 2 wrong answers, the end-of-quiz screen, and starting a new quiz on a different topic.
 
